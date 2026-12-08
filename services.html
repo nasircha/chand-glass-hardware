@@ -195,7 +195,7 @@ footer{background:#070b08!important;color:#aab7ad!important;border-top:1px solid
     const message='Hello CHAND Glass Hardware, I am interested in '+productName+'. Please share product details, availability and pricing.';
     const actions=document.createElement('div');
     actions.className='product-contact-actions';
-    actions.innerHTML='<a class="wa-enquiry" target="_blank" rel="noopener" href="https://wa.me/'+phone+'?text='+encodeURIComponent(message)+'" aria-label="Enquire about '+productName+' on WhatsApp">WhatsApp Enquiry</a><a class="call-enquiry" href="tel:+91'+phone+'" aria-label="Call CHAND about '+productName+'">Call Now</a>';
+    actions.innerHTML='<a class="wa-enquiry" target="_blank" rel="noopener" href="https://wa.me/'+phone+'?text='+encodeURIComponent(message)+'" aria-label="Enquire about '+productName+' on WhatsApp">WhatsApp Enquiry</a>';
     card.appendChild(actions);
   });
 })();
