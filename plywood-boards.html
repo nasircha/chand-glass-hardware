@@ -95,4 +95,83 @@ header#top,header.top{position:fixed!important;top:0!important;left:50%!importan
 .whatsapp-float:hover{transform:translateY(-4px) scale(1.04)!important;box-shadow:0 8px 24px rgba(37,211,102,.35)!important}
 .whatsapp-float svg{width:32px!important;height:32px!important;display:block!important}
 @media(max-width:700px){.whatsapp-float{right:16px!important;bottom:16px!important;width:56px!important;height:56px!important}.whatsapp-float svg{width:30px!important;height:30px!important}}
+
+/* CHAND unified store design system */
+:root{--bg:#070b08;--panel:#101812;--text:#f5f8f5;--muted:#aab7ad;--yellow:#20c45a;--line:#263b2e;--max:1240px}
+html{scroll-padding-top:100px}
+body{background:#070b08!important;color:#f5f8f5!important}
+.wrap{width:min(1240px,calc(100% - 48px))!important;margin-left:auto!important;margin-right:auto!important}
+header#top,header.top{height:82px!important;width:min(1240px,calc(100% - 48px))!important;left:50%!important;transform:translateX(-50%)!important;display:flex!important;align-items:center!important;justify-content:space-between!important;gap:20px!important;padding:0!important;background:#080d09!important;border-bottom:1px solid #263b2e!important}
+.brand{display:flex!important;align-items:center!important;gap:11px!important;min-width:max-content}
+.brand-mark,.mark{width:40px!important;height:40px!important;flex:0 0 40px!important;border:2px solid #20c45a!important;color:#20c45a!important;display:grid!important;place-items:center!important;font:800 25px 'Barlow Condensed'!important}
+.brand-mark:after{border-color:#f5f8f5!important;background:#080d09!important}
+.brand-name,.brand b{font:800 28px/.85 'Barlow Condensed'!important;letter-spacing:.4px!important;color:#f5f8f5!important}
+.brand-name small,.brand small{display:block!important;color:#27d45f!important;font:700 10px 'DM Sans'!important;margin-top:6px!important}
+.nav{display:flex!important;align-items:center!important;gap:clamp(12px,1.7vw,22px)!important;font-size:12px!important;font-weight:700!important}
+.nav a{color:#e8eee9!important}
+.nav a:hover,.nav a.active{color:#27d45f!important}
+.quote,.btn{background:#20c45a!important;color:#061008!important;border:0!important;border-radius:8px!important;font:800 13px 'DM Sans'!important;padding:13px 18px!important}
+.quote:hover,.btn:hover{background:#43e875!important;color:#061008!important}
+.eyebrow{color:#27d45f!important}
+h1,h2,h3{font-family:'Barlow Condensed',sans-serif!important}
+.page-hero{padding:52px 0 44px!important;gap:40px!important;border-bottom:1px solid #263b2e!important}
+.page-hero img,.hero-media img{border-radius:10px!important;object-fit:cover!important}
+.page-hero img{height:340px!important}
+.hero{grid-template-columns:1fr 1fr!important;min-height:380px!important;gap:36px!important;align-items:center!important}
+.hero-copy{padding:42px 0!important}
+.hero h1,h1{font-size:clamp(54px,6vw,82px)!important;line-height:.9!important;margin:16px 0!important}
+.hero h1 span,h1 span{color:#27d45f!important}
+.hero-media{height:340px!important;min-height:340px!important}
+.hero-media:after{background:#20c45a!important}
+.hero p,.lead{color:#b9c5bc!important;line-height:1.75!important}
+.trust{background:#0c130e!important;border-color:#203729!important}
+.trust div{border-color:#203729!important}
+.trust b{color:#27d45f!important}
+.section,.content{padding-top:54px!important;padding-bottom:60px!important}
+.section h2,.content h2,.band h2,.cta h2{font-size:clamp(36px,4vw,50px)!important;line-height:.98!important}
+.cards,.tiles{gap:16px!important}
+.card,.tile{background:#101812!important;border:1px solid #263b2e!important;border-radius:10px!important}
+.card:hover,.tile:hover{border-color:#20c45a!important}
+.card a{color:#27d45f!important}
+.band{background:#0c130e!important;border-color:#203729!important}
+.cta{background:#123c23!important;color:#f5f8f5!important}
+.cta p{color:#d2dfd5!important}
+footer{background:#070b08!important;color:#aab7ad!important;border-top:1px solid #203729!important}
+.footer b,.foot b{font:800 22px 'Barlow Condensed'!important;color:#f5f8f5!important}
+.footer b span,.foot b span{color:#27d45f!important}
+.menu{color:#f5f8f5!important}
+@media(max-width:850px){
+ .nav{gap:10px!important;font-size:11px!important}
+ .hero{gap:22px!important}
+ .page-hero{gap:26px!important}
+}
+@media(max-width:700px){
+ body{padding-top:70px!important}
+ .wrap{width:calc(100% - 32px)!important}
+ header#top,header.top{width:calc(100% - 32px)!important;height:70px!important;gap:10px!important}
+ .brand-name,.brand b{font-size:25px!important}
+ .brand-mark,.mark{width:37px!important;height:37px!important;flex-basis:37px!important}
+ .menu{display:block!important;min-width:44px!important;min-height:44px!important}
+ .nav{display:none!important;position:absolute!important;top:69px!important;left:0!important;right:0!important;width:100%!important;background:#0c130e!important;padding:14px 16px 20px!important;flex-direction:column!important;align-items:stretch!important;gap:0!important;border:1px solid #263b2e!important;z-index:100!important}
+ .top.open .nav{display:flex!important}
+ .nav a{display:block!important;padding:13px 10px!important;border-bottom:1px solid #203729!important;font-size:14px!important}
+ .quote{display:none!important}
+ .hero{display:flex!important;flex-direction:column!important;min-height:0!important;gap:0!important}
+ .hero-copy{padding:38px 0 22px!important}
+ .hero h1,h1{font-size:clamp(52px,14vw,68px)!important}
+ .hero-media{height:230px!important;min-height:230px!important;margin:0 -16px!important}
+ .hero-media img{height:100%!important}
+ .page-hero{display:flex!important;flex-direction:column!important;padding:38px 0 30px!important;gap:20px!important}
+ .page-hero img{height:230px!important;width:100%!important}
+ .section,.content{padding:40px 0 48px!important}
+ .section h2,.content h2,.band h2,.cta h2{font-size:clamp(34px,9vw,42px)!important}
+ .cards,.tiles{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}
+ .card img{height:140px!important}
+ .band-inner{display:block!important}
+ .footer,.foot{display:flex!important;flex-direction:column!important;align-items:center!important;text-align:center!important;gap:9px!important}
+}
+@media(max-width:390px){
+ .cards,.tiles{grid-template-columns:1fr!important}
+ .card img{height:185px!important}
+}
 </style></head><body><header class="wrap top" id="top"><a class="brand" href="index.html"><span class="mark">C</span><span><b>CHAND</b><small>Glass Hardware</small></span></a><button class="menu" aria-label="Toggle navigation" onclick="document.getElementById('top').classList.toggle('open')">☰</button><nav class="nav"><a href="index.html">Home</a><a class="" href="glass-solutions.html">Glass</a><a class="active" href="plywood-boards.html">Plywood</a><a class="" href="hardware-fittings.html">Hardware</a><a class="" href="about.html">About</a><a class="" href="services.html">Services</a><a class="" href="contact.html">Contact</a></nav><a class="quote" href="contact.html">Get Quote ↗</a></header><main><section class="wrap page-hero"><div><div class="eyebrow">CHAND Glass Hardware</div><h1>Plywood & <span>Boards</span></h1><p class="lead">Explore board and surface options for furniture, cabinetry and interior projects.</p><p class="lead">Find suitable plywood and board materials for the look and use your project needs.</p><a class="btn" href="contact.html">Enquire Now ↗</a></div><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=85" alt="Plywood & Boards" fetchpriority="high"></section><section class="wrap content"><div class="eyebrow">Discover CHAND</div><h2>Boards for every build</h2><p>The right board is an important starting point for furniture and interior work. Share your application and preferred finish to discuss suitable options.</p><div class="tiles"><article class="tile"><h3>Plywood</h3><p>Versatile sheet material for a range of furniture and interior uses.</p></article><article class="tile"><h3>Boards & panels</h3><p>Explore panel options for practical construction and fit-outs.</p></article><article class="tile"><h3>Laminates & finishes</h3><p>Surface choices to help complete the look of your space.</p></article></div></section><section class="cta"><div class="wrap"><h2>Looking for a product?</h2><p>Contact CHAND Glass Hardware for product details, availability and pricing.</p><a class="btn" href="contact.html">Contact CHAND ↗</a></div></section></main><footer><div class="wrap foot"><b>CHAND <span>GLASS HARDWARE</span></b><span>GLASS • PLYWOOD • HARDWARE</span><span>© <span id="year"></span> CHAND Glass Hardware</span></div></footer><script>document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('.nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('top').classList.remove('open')))</script><a class="whatsapp-float" href="https://wa.me/918969284292?text=Hello%20CHAND%20Glass%20Hardware%2C%20I%20want%20to%20enquire%20about%20your%20products." target="_blank" rel="noopener noreferrer" aria-label="Chat with CHAND Glass Hardware on WhatsApp" title="Chat on WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path fill="currentColor" d="M16.02 3.2A12.7 12.7 0 0 0 5.1 22.38L3.3 28.9l6.68-1.75A12.7 12.7 0 1 0 16.02 3.2Zm0 23.1c-2 0-3.96-.54-5.66-1.56l-.4-.24-3.96 1.04 1.06-3.86-.26-.4a10.4 10.4 0 1 1 9.22 5.02Zm5.72-7.78c-.31-.16-1.84-.91-2.13-1.02-.29-.1-.5-.16-.71.16-.21.31-.81 1.02-.99 1.23-.18.21-.36.23-.67.08-.31-.16-1.32-.49-2.51-1.55-.93-.83-1.56-1.85-1.74-2.16-.18-.31-.02-.48.14-.64.14-.14.31-.36.47-.54.16-.18.21-.31.31-.52.1-.21.05-.39-.03-.55-.08-.16-.71-1.7-.97-2.33-.26-.61-.52-.53-.71-.54h-.6c-.21 0-.55.08-.84.39-.29.31-1.1 1.07-1.1 2.61s1.13 3.03 1.29 3.24c.16.21 2.22 3.39 5.38 4.75.75.32 1.33.51 1.79.65.75.24 1.43.2 1.97.12.6-.09 1.84-.75 2.1-1.49.26-.73.26-1.36.18-1.49-.08-.13-.29-.21-.6-.37Z"/></svg></a></body></html>
