@@ -1,0 +1,40 @@
+/* CHAND Glass Hardware — Minimal Black theme */
+:root{
+  --bg:#080808!important;
+  --panel:#111111!important;
+  --text:#f4f4f2!important;
+  --muted:#a2a2a0!important;
+  --yellow:#eeeeec!important;
+  --line:#292929!important;
+  color-scheme:dark;
+}
+html,body{background:#080808!important;color:#f4f4f2!important}
+body{background-image:none!important}
+header,footer,.site-header,.site-footer{background:#080808!important;border-color:#292929!important}
+.brand-mark,.mark{border-color:#e8e8e6!important;color:#f4f4f2!important}
+.brand-mark:after{border-color:#a0a0a0!important;background:#080808!important}
+.brand-name small,.brand small,.eyebrow,.nav a:hover,.nav a.active,h1 span,.section-kicker{color:#c8c8c5!important}
+.nav a{color:#d1d1ce!important}
+.nav a:hover,.nav a.active{color:#fff!important}
+.quote,.btn,.button,.primary-btn,.wa-enquiry,.product-contact-actions a{
+  background:#ededeb!important;color:#080808!important;border:1px solid #ededeb!important;
+  border-radius:3px!important;box-shadow:none!important
+}
+.quote:hover,.btn:hover,.button:hover,.primary-btn:hover,.wa-enquiry:hover,.product-contact-actions a:hover{
+  background:#cfcfcb!important;color:#080808!important;transform:translateY(-1px)
+}
+.card,.product-card,.service-card,.feature-card,.contact-card,.info-card,.category-card,
+.panel,.stat-card,.form-card{
+  background:#111!important;border:1px solid #292929!important;box-shadow:none!important;border-radius:4px!important
+}
+input,select,textarea{background:#101010!important;color:#f4f4f2!important;border:1px solid #393939!important;border-radius:3px!important}
+input:focus,select:focus,textarea:focus{outline:1px solid #aaa!important;border-color:#aaa!important}
+hr,.divider{border-color:#292929!important}
+a{transition:color .18s ease,background .18s ease,border-color .18s ease}
+img{border-radius:2px}
+::selection{background:#eee;color:#080808}
+@media(max-width:700px){
+  .wrap{width:min(100% - 32px,1240px)!important}
+  header{background:#080808!important}
+  .nav{background:#0d0d0d!important;border:1px solid #292929!important}
+}
